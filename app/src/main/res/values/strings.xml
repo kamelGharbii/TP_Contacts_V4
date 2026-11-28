@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mes Contacts</string>
+    <string name="title_liste">Mes Contacts</string>
+    <string name="title_detail_new">Nouveau contact</string>
+    <string name="title_detail_edit">Détail du contact</string>
+    <string name="title_carte">Localisation</string>
+    <string name="title_parametres">Paramètres</string>
+
+    <string name="search_hint">Rechercher (nom, prénom, téléphone)…</string>
+    <string name="empty_list_title">Aucun contact trouvé</string>
+    <string name="empty_list_subtitle">Essayez un autre filtre ou ajoutez un nouveau contact avec le bouton +.</string>
+    <string name="fab_new_contact">Nouveau</string>
+
+    <string name="label_nom">Nom *</string>
+    <string name="label_prenom">Prénom *</string>
+    <string name="label_telephone">Téléphone *</string>
+    <string name="label_email">E-mail</string>
+    <string name="label_latitude">Latitude</string>
+    <string name="label_longitude">Longitude</string>
+
+    <string name="btn_galerie">Galerie</string>
+    <string name="btn_camera">Caméra</string>
+    <string name="btn_voir_carte">Voir sur la carte</string>
+    <string name="btn_enregistrer">Enregistrer</string>
+    <string name="btn_annuler">Annuler</string>
+    <string name="btn_supprimer">Supprimer</string>
+    <string name="action_settings">Paramètres</string>
+
+    <string name="err_required">Champ obligatoire</string>
+    <string name="err_email_invalid">Adresse e-mail invalide</string>
+    <string name="err_gps_pair">Renseignez les deux coordonnées (latitude et longitude)</string>
+    <string name="err_lat_range">Latitude invalide (entre -90 et 90)</string>
+    <string name="err_lon_range">Longitude invalide (entre -180 et 180)</string>
+    <string name="err_no_phone_app">Aucune application téléphone disponible</string>
+    <string name="err_no_email_app">Aucune application de messagerie disponible</string>
+    <string name="err_no_camera_app">Appareil photo indisponible</string>
+    <string name="err_empty_phone">Numéro de téléphone vide</string>
+    <string name="err_empty_email">Adresse e-mail vide</string>
+    <string name="err_contact_not_found">Contact introuvable en base de données</string>
+
+    <string name="delete_dialog_title">Supprimer le contact</string>
+    <string name="delete_dialog_message">Voulez-vous vraiment supprimer %1$s ? Cette action est irréversible.</string>
+    <string name="delete_dialog_confirm">Supprimer</string>
+
+    <string name="map_no_coords_title">Aucune position GPS</string>
+    <string name="map_no_coords_desc">Ce contact ne possède pas de coordonnées GPS valides (latitude entre -90 et 90, longitude entre -180 et 180).</string>
+
+    <plurals name="contact_count">
+        <item quantity="zero">0 contact</item>
+        <item quantity="one">%d contact</item>
+        <item quantity="other">%d contacts</item>
+    </plurals>
+</resources>
